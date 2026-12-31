@@ -14,7 +14,7 @@ import {
   Text
 } from '@sanity/ui'
 import {useCallback, useEffect, useRef, useState, type ReactNode} from 'react'
-import styled from 'styled-components'
+import {styled} from 'styled-components'
 
 import {countActiveFilters, FilterBar} from './FilterBar'
 import {errorMessage, isAbortError, useDebouncedValue, useStoredLayout} from './hooks'
