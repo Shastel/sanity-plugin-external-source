@@ -21,7 +21,7 @@ Built exclusively with [`@sanity/ui`](https://www.sanity.io/ui), so it looks and
 npm install sanity-plugin-external-source
 ```
 
-Compatible with Sanity Studio **v3.78+, v4, v5 and v6** (Node 20.19+).
+Compatible with Sanity Studio **v6.27+ and v7** (Node 22.12+, React 19.2+).
 
 ## Quick start
 

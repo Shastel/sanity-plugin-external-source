@@ -4,10 +4,7 @@ export default defineConfig({
   dist: 'dist',
   tsconfig: 'tsconfig.dist.json',
 
-  babel: {styledComponents: false},
-
-  extract: {
-    checkTypes: false,
+  tsdoc: {
     rules: {
       'ae-incompatible-release-tags': 'off',
       'ae-internal-missing-underscore': 'off',
